@@ -1,45 +1,42 @@
----
+# POS System - Frontend
 
-## 🔧 Installation & Setup
+A React-based frontend for a Point of Sale (POS) System. Connects to Laravel 11 REST API backend.
 
-```bash
-# 1. Clone the repository
-git clone https://github.com/fayazahmedsaand123/pos-frontend.git
-cd pos-frontend
+## Tech Stack
 
-# 2. Install dependencies
-npm install
+- Framework: React 18
+- Language: JavaScript
+- Styling: CSS
+- HTTP Client: Axios
+- Routing: React Router DOM
 
-# 3. Start the development server
-npm start
-```
+## Features
 
-App runs at: `http://localhost:3000`
+- Dashboard with sales statistics
+- Category Management (Add, Edit, Delete)
+- Product Management (Add, Edit, Delete)
+- Orders and Sales Management
+- Navbar with navigation
+- Connected to Laravel REST API
 
----
+## Installation & Setup
 
-## 🔗 API Connection
+    git clone https://github.com/fayazahmedsaand123/pos-frontend.git
+    cd pos-frontend
+    npm install
+    npm start
 
-Make sure `pos-backend` is running at `http://localhost:8000`
+App runs at: http://localhost:3000
 
-Backend repo: [pos-backend](https://github.com/fayazahmedsaand123/pos-backend)
+## API Connection
 
----
+Make sure pos-backend is running at http://localhost:8000
 
-## 📸 Pages
+Backend repo: https://github.com/fayazahmedsaand123/pos-backend
 
-| Page | Description |
-|------|-------------|
-| Dashboard | Total sales, orders, products stats |
-| Categories | Manage product categories |
-| Products | Manage products with price & stock |
-| Sales | View and manage orders |
+## Developer
 
----
-
-## 👨‍💻 Developer
-
-**Fayaz Ahmed**  
-Full Stack Web Developer (Laravel | React | MySQL)  
-📧 Fayazahmedsaand93@gmail.com  
-🐙 [GitHub](https://github.com/fayazahmedsaand123)
+Fayaz Ahmed
+Full Stack Web Developer (Laravel | React | MySQL)
+Email: Fayazahmedsaand93@gmail.com
+GitHub: https://github.com/fayazahmedsaand123
